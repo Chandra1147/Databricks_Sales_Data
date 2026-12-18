@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,product_id,product_name,category,store_id,city,quantity,unit_price,discount_percent,payment_method
+ORD0029,2026-12-04,C005,P001,Rice 5kg,Grocery,S001,Bengaluru,2,350,5,Card
+ORD0030,2026-12-04,C006,P002,Milk 1L,Dairy,S002,Mangaluru,3,60,0,Cash
+ORD0031,2026-12-04,C007,P003,Cotton T-Shirt,Clothing,S003,Hyderabad,2,599,10,UPI
+ORD0032,2026-12-04,C008,P004,Bluetooth Speaker,Electronics,S001,Bengaluru,1,1499,5,Card
+ORD0033,2026-12-04,C009,P005,Shampoo 200ml,Personal Care,S002,Mangaluru,2,249,0,Cash
+ORD0034,2026-12-04,C010,P006,Cooking Oil 1L,Grocery,S003,Hyderabad,4,155,10,UPI
+ORD0035,2026-12-04,C011,P007,Running Shoes,Footwear,S001,Bengaluru,1,1999,5,Card
+ORD0036,2026-12-04,C012,P008,Tea 250g,Grocery,S002,Mangaluru,3,140,0,Cash
+ORD0037,2026-12-04,C001,P001,Rice 5kg,Grocery,S003,Hyderabad,1,350,5,UPI
+ORD0038,2026-12-04,C002,P003,Cotton T-Shirt,Clothing,S001,Bengaluru,2,599,10,Card
